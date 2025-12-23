@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+    <link rel="icon" href="OIP (1).jpeg">
+<head>
+    <meta charset="UTF-8">
+    <title>BIODATA</title>
+    <style>
+        body {
+            font-family: cursive;
+            background: rgb(253, 251, 252);
+            padding: 20px;
+            color:rgb(118, 4, 76);
+           
+            
+        }
+
+        .form-box, .biodata {
+            background: rgb(248, 160, 215);
+            padding: 20px;
+            width: 100%;
+            border-radius: 10px;
+           
+            
+          
+        }
+        input, textarea {
+            width: 40%;
+            margin: 8px 0;
+            padding: 8px ;
+            border-radius: 10px;
+        }
+        button {
+            background: rgb(118, 4, 76);
+            color: white;
+            border: none;
+            cursor: pointer;
+            width: 40%;
+            margin: 8px 0;
+            padding: 8px;
+            border-radius: 10px;
+            
+        }
+        h1 {
+            border-bottom: 2px solid rgb(118, 4, 76);
+        }
+        p{
+            color: rgb(118, 4, 76);
+        }
+    </style>
+</head>
+<body>
+<center>
+<h1>BIODATA GENERATOR</h1>
+
+
+
+   
+    <div class="form-box">
+        <h1>Enter Details</h1><br>
+        <input type="text" id="name" placeholder="Full Name"><br>
+        <input type="text" id="dob" placeholder="DOB"> <br>
+        <input type="email" id="email" placeholder="Email"><br>
+        <input type="number" id="phone" placeholder="Phone Number"><br>
+        <input type="text" id="FatherName" placeholder="Father Name"><br>
+        <input type="text" id="MotherName" placeholder="Mother Name"><br>
+        <textarea name="Address" id="Address" placeholder="Address"></textarea><br>
+        <button onclick="generateBiodata()">Generate Biodata</button>
+    </div>
+    <hr>
+
+    <div class="biodata">
+        <h2 id="head">BIODATA</h2>
+        <p id="b-name"><b>Name:</b></p>
+
+        <p id="b-email"><b>Email:</b></p>
+
+        <p id="b-phone"><b>Phone Number:</b></p>
+
+        <p id="b-dob"><b>DOB:</b></p>
+
+        
+        <p id="b-FatherName"><b>Father Name:</b></p>
+
+        
+        <p id="b-MotherName"><b>Mother Name:</b></p>
+
+        
+        <p id="b-Address"><b>Address:</b></p>
+
+        <p id="tq"></p>    </div>
+
+
+</center>
+
+<script>
+    
+    function generateBiodata() {
+        document.getElementById("head").innerText;
+        
+        document.getElementById("b-name").innerText ="Name:"+" "+
+            document.getElementById("name").value;
+
+        document.getElementById("b-email").innerText ="E-mail:"+" "+
+            document.getElementById("email").value;
+
+        document.getElementById("b-phone").innerText ="Phone Number:"+" "+
+            document.getElementById("phone").value;
+
+        document.getElementById("b-FatherName").innerText ="Father Name:"+" "+
+            document.getElementById("FatherName").value;
+
+        document.getElementById("b-MotherName").innerText ="Mother Name:"+" "+
+            document.getElementById("MotherName").value;
+
+        document.getElementById("b-Address").innerText ="Address:"+" "+
+            document.getElementById("Address").value;
+
+        document.getElementById("b-dob").innerText ="DOB:"+" "+
+            document.getElementById("dob").value;
+
+            document.getElementById("tq").innerText ="*****************"
+    }
+   
+</script>
+
+</body>
+</html>
+
